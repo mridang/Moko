@@ -6,7 +6,7 @@ package com.mridang.moko.enums;
  */
 public enum Category {
 
-    UNKNOWN, MOVIE, ALBUM, GAME, BOOK, SHOW, APP, MISC, EVERYTHING;
+    UNKNOWN, MOVIE, ALBUM, GAME, SHOW, APP, MISC, EVERYTHING;
 
     /*
      * This methods returns the enum corresponding to a string

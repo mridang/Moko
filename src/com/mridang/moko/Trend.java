@@ -56,7 +56,7 @@ public class Trend extends SherlockActivity {
     /*
      * The sorting option that should be used when showing results
      */
-    public Sort srtSort = Sort.BY_SEEDERS;
+    public String srtSort = Sort.BY_SEEDERS.name();
     /*
      * The filtering option that should be used when showing results
      */
@@ -562,7 +562,7 @@ public class Trend extends SherlockActivity {
     /*
      * This hides the full screen loading animation
      */
-    public void hideProgress() {
+    void hideProgress() {
 
         ProgressBar pbrProgress = (ProgressBar) findViewById(R.id.progress);
         pbrProgress.setVisibility(View.GONE);
@@ -575,7 +575,7 @@ public class Trend extends SherlockActivity {
     /*
      * This will show a dialog with the filtering options
      */
-    public void showFilters() {
+    public void showFilterDialog() {
 
         final ArrayList<CharSequence> lstChoices = new ArrayList<CharSequence>();
 

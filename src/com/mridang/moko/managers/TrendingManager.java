@@ -30,14 +30,14 @@ public class TrendingManager {
      * The list of sorting options
      */
     public static enum Sort {
-        BY_SEEDERS, BY_LEECHERS, BY_DATE, BY_SIZE
+        BY_SEEDERS, BY_DATE, BY_SIZE
     }
 
     /*
      * The list of grouping options
      */
     public static enum Group {
-        BY_SITE, BY_DATE, BY_TYPE, BY_QUALITY
+        BY_SITE, BY_DATE, BY_TYPE
     }
 
     /*

@@ -141,7 +141,7 @@ public class Torrent implements Row, Serializable {
      *
      * @return the verification of the torrent
      */
-    public String getVerification() {
+    public Boolean getVerification(String strSite) {
 
         if (this.booVerified == true) {
             return "Verified";
@@ -179,7 +179,7 @@ public class Torrent implements Row, Serializable {
      *
      * @return the quality of the torrent
      */
-    public String getQuality() {
+    public Boolean isHighQuality() {
 
         if (this.lngSize< 4831838208L) {
             return "LQ";
@@ -227,7 +227,7 @@ public class Torrent implements Row, Serializable {
      *
      * @return  the number of seeders
      */
-    public Integer getSeeders() {
+    public Long getSeeders() {
 
         return this.intSeeders;
 
@@ -260,7 +260,7 @@ public class Torrent implements Row, Serializable {
      *
      * @return  the size of the torrent
      */
-    public Long getSize() {
+    public Integer getSize() {
 
         return this.lngSize;
 

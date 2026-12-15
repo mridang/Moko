@@ -76,7 +76,7 @@ public class Indexer {
      * @param  lstParams a list of name-value pairs to post
      * @return String    the results of the POST request
      */
-    public String doPost(String strUrl, List<NameValuePair> lstParams) throws Exception {
+    public String doPost(java.net.URI uriUrl, List<NameValuePair> lstParams) throws Exception {
 
         Integer intTry = 0;
 
@@ -252,7 +252,7 @@ public class Indexer {
      *
      * @return a list of results.
      */
-    public ArrayList<Torrent> doSearch(String strQuery) {
+    public ArrayList<Torrent> doSearch(String strQuery, Integer intPage) {
 
         return null;
 

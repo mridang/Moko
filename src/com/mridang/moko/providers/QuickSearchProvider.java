@@ -18,11 +18,11 @@ public class QuickSearchProvider extends SearchRecentSuggestionsProvider {
     /*
      * The unique name of the search provider
      */
-    public final static String AUTHORITY = "com.mridang.moko.providers.QuickSearchProvider";
+    public final static String AUTHORITY = "com.mridang.moko.search.QuickSearchProvider";
     /*
      * The type of search suggestions to return
      */
-    public final static int MODE = DATABASE_MODE_QUERIES | DATABASE_MODE_2LINES;
+    final static int MODE = DATABASE_MODE_QUERIES | DATABASE_MODE_2LINES;
 
     /*
      * @see android.content.SearchRecentSuggestionsProvider#
